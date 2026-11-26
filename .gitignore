@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Spark / Delta / Derby
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+data/delta/
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+
+# Environment
+.env
