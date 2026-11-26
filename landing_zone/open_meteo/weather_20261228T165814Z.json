@@ -1,0 +1,610 @@
+{
+  "source": "open_meteo_current_weather",
+  "batch_id": "20261228T165814Z",
+  "ingestion_timestamp": "2026-12-28T16:58:17.998381+00:00",
+  "observation_note": "Open-Meteo current weather is a snapshot at observation/ingestion time, not historical weather at the earthquake event time.",
+  "record_count": 15,
+  "failed_count": 0,
+  "records": [
+    {
+      "event_id": "us7000u90m",
+      "requested_latitude": -21.0791,
+      "requested_longitude": -178.5066,
+      "fetched_at_utc": "2026-12-28T16:58:15.552860+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": -21.054482,
+        "longitude": -178.53807,
+        "generationtime_ms": 30.04932403564453,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 0.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": 25.2,
+          "relative_humidity_2m": 72,
+          "apparent_temperature": 24.6,
+          "precipitation": 0.03,
+          "weather_code": 51,
+          "wind_speed_10m": 29.8,
+          "wind_direction_10m": 110,
+          "surface_pressure": 1014.3
+        }
+      }
+    },
+    {
+      "event_id": "tx2026zntsph",
+      "requested_latitude": 31.902,
+      "requested_longitude": -102.054,
+      "fetched_at_utc": "2026-12-28T16:58:15.767982+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": 31.913336,
+        "longitude": -102.055305,
+        "generationtime_ms": 14.040708541870117,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 830.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": 9.3,
+          "relative_humidity_2m": 29,
+          "apparent_temperature": 2.9,
+          "precipitation": 0.0,
+          "weather_code": 0,
+          "wind_speed_10m": 23.4,
+          "wind_direction_10m": 31,
+          "surface_pressure": 928.8
+        }
+      }
+    },
+    {
+      "event_id": "ci41381455",
+      "requested_latitude": 32.4045,
+      "requested_longitude": -115.22134,
+      "fetched_at_utc": "2026-12-28T16:58:15.930282+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": 32.39761,
+        "longitude": -115.219124,
+        "generationtime_ms": 1.2968778610229492,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 7.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": 13.0,
+          "relative_humidity_2m": 29,
+          "apparent_temperature": 9.3,
+          "precipitation": 0.0,
+          "weather_code": 3,
+          "wind_speed_10m": 7.0,
+          "wind_direction_10m": 314,
+          "surface_pressure": 1017.5
+        }
+      }
+    },
+    {
+      "event_id": "aka2026zrqwyn",
+      "requested_latitude": 58.715,
+      "requested_longitude": -154.78,
+      "fetched_at_utc": "2026-12-28T16:58:16.086077+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": 58.73462,
+        "longitude": -154.74388,
+        "generationtime_ms": 0.24819374084472656,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 765.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": -10.2,
+          "relative_humidity_2m": 90,
+          "apparent_temperature": -14.9,
+          "precipitation": 0.0,
+          "weather_code": 45,
+          "wind_speed_10m": 8.6,
+          "wind_direction_10m": 31,
+          "surface_pressure": 885.1
+        }
+      }
+    },
+    {
+      "event_id": "us7000u900",
+      "requested_latitude": 53.3349,
+      "requested_longitude": -165.5665,
+      "fetched_at_utc": "2026-12-28T16:58:16.238597+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": 53.321613,
+        "longitude": -165.62738,
+        "generationtime_ms": 0.17249584197998047,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 0.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": 1.7,
+          "relative_humidity_2m": 72,
+          "apparent_temperature": -8.9,
+          "precipitation": 0.03,
+          "weather_code": 85,
+          "wind_speed_10m": 55.0,
+          "wind_direction_10m": 279,
+          "surface_pressure": 980.3
+        }
+      }
+    },
+    {
+      "event_id": "us7000u8zz",
+      "requested_latitude": 35.4687,
+      "requested_longitude": 26.6019,
+      "fetched_at_utc": "2026-12-28T16:58:16.395697+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": 35.46314,
+        "longitude": 26.604492,
+        "generationtime_ms": 0.1556873321533203,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 0.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": 15.0,
+          "relative_humidity_2m": 61,
+          "apparent_temperature": 9.2,
+          "precipitation": 0.0,
+          "weather_code": 3,
+          "wind_speed_10m": 35.4,
+          "wind_direction_10m": 308,
+          "surface_pressure": 1017.0
+        }
+      }
+    },
+    {
+      "event_id": "us7000u8zy",
+      "requested_latitude": 51.5955,
+      "requested_longitude": 176.8934,
+      "fetched_at_utc": "2026-12-28T16:58:16.554293+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": 51.564144,
+        "longitude": 176.89655,
+        "generationtime_ms": 0.2048015594482422,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 0.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": 2.2,
+          "relative_humidity_2m": 74,
+          "apparent_temperature": -11.5,
+          "precipitation": 0.03,
+          "weather_code": 85,
+          "wind_speed_10m": 76.9,
+          "wind_direction_10m": 260,
+          "surface_pressure": 992.0
+        }
+      }
+    },
+    {
+      "event_id": "us7000u8zv",
+      "requested_latitude": 35.572,
+      "requested_longitude": 26.5551,
+      "fetched_at_utc": "2026-12-28T16:58:16.892581+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": 35.579086,
+        "longitude": 26.555935,
+        "generationtime_ms": 0.1456737518310547,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 0.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": 15.0,
+          "relative_humidity_2m": 59,
+          "apparent_temperature": 9.2,
+          "precipitation": 0.0,
+          "weather_code": 3,
+          "wind_speed_10m": 34.0,
+          "wind_direction_10m": 309,
+          "surface_pressure": 1017.0
+        }
+      }
+    },
+    {
+      "event_id": "us7000u8zh",
+      "requested_latitude": -4.3142,
+      "requested_longitude": 153.3747,
+      "fetched_at_utc": "2026-12-28T16:58:17.054982+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": -4.3233743,
+        "longitude": 153.36058,
+        "generationtime_ms": 3.610372543334961,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 0.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": 28.7,
+          "relative_humidity_2m": 77,
+          "apparent_temperature": 33.7,
+          "precipitation": 0.0,
+          "weather_code": 3,
+          "wind_speed_10m": 9.1,
+          "wind_direction_10m": 352,
+          "surface_pressure": 1010.6
+        }
+      }
+    },
+    {
+      "event_id": "us7000u8z2",
+      "requested_latitude": -29.7404,
+      "requested_longitude": -71.4942,
+      "fetched_at_utc": "2026-12-28T16:58:17.211119+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": -29.77153,
+        "longitude": -71.49826,
+        "generationtime_ms": 0.13756752014160156,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 0.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": 18.1,
+          "relative_humidity_2m": 90,
+          "apparent_temperature": 20.4,
+          "precipitation": 0.0,
+          "weather_code": 0,
+          "wind_speed_10m": 17.4,
+          "wind_direction_10m": 210,
+          "surface_pressure": 1012.6
+        }
+      }
+    },
+    {
+      "event_id": "us7000u8z1",
+      "requested_latitude": -17.9939,
+      "requested_longitude": -177.8961,
+      "fetched_at_utc": "2026-12-28T16:58:17.367819+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": -17.961336,
+        "longitude": -177.90088,
+        "generationtime_ms": 0.14269351959228516,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 0.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": 25.4,
+          "relative_humidity_2m": 75,
+          "apparent_temperature": 26.5,
+          "precipitation": 0.0,
+          "weather_code": 0,
+          "wind_speed_10m": 21.1,
+          "wind_direction_10m": 99,
+          "surface_pressure": 1012.6
+        }
+      }
+    },
+    {
+      "event_id": "us7000u8yx",
+      "requested_latitude": 8.2981,
+      "requested_longitude": -84.2061,
+      "fetched_at_utc": "2026-12-28T16:58:17.528782+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": 8.330404,
+        "longitude": -84.21097,
+        "generationtime_ms": 4.3888092041015625,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 0.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": 29.4,
+          "relative_humidity_2m": 71,
+          "apparent_temperature": 35.9,
+          "precipitation": 0.0,
+          "weather_code": 0,
+          "wind_speed_10m": 7.5,
+          "wind_direction_10m": 262,
+          "surface_pressure": 1008.5
+        }
+      }
+    },
+    {
+      "event_id": "us7000u8yg",
+      "requested_latitude": -24.2844,
+      "requested_longitude": -67.1706,
+      "fetched_at_utc": "2026-12-28T16:58:17.683923+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": -24.288225,
+        "longitude": -67.18851,
+        "generationtime_ms": 0.20396709442138672,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 4338.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": 16.9,
+          "relative_humidity_2m": 10,
+          "apparent_temperature": 15.1,
+          "precipitation": 0.0,
+          "weather_code": 0,
+          "wind_speed_10m": 13.2,
+          "wind_direction_10m": 224,
+          "surface_pressure": 620.1
+        }
+      }
+    },
+    {
+      "event_id": "us7000u8yc",
+      "requested_latitude": 51.6279,
+      "requested_longitude": 159.7549,
+      "fetched_at_utc": "2026-12-28T16:58:17.843081+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": 51.634445,
+        "longitude": 159.70909,
+        "generationtime_ms": 0.3763437271118164,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 0.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": -1.2,
+          "relative_humidity_2m": 67,
+          "apparent_temperature": -11.4,
+          "precipitation": 0.0,
+          "weather_code": 0,
+          "wind_speed_10m": 49.6,
+          "wind_direction_10m": 267,
+          "surface_pressure": 1008.9
+        }
+      }
+    },
+    {
+      "event_id": "us7000u8y8",
+      "requested_latitude": -14.0998,
+      "requested_longitude": -74.1448,
+      "fetched_at_utc": "2026-12-28T16:58:17.998339+00:00",
+      "observation_note": "Open-Meteo current weather snapshot at ingestion time, not historical weather at earthquake event time.",
+      "payload": {
+        "latitude": -14.094903,
+        "longitude": -74.14206,
+        "generationtime_ms": 0.23603439331054688,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 4252.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "apparent_temperature": "°C",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "surface_pressure": "hPa"
+        },
+        "current": {
+          "time": "2026-12-28T16:45",
+          "interval": 900,
+          "temperature_2m": 11.4,
+          "relative_humidity_2m": 63,
+          "apparent_temperature": 12.2,
+          "precipitation": 0.08,
+          "weather_code": 51,
+          "wind_speed_10m": 4.8,
+          "wind_direction_10m": 42,
+          "surface_pressure": 624.8
+        }
+      }
+    }
+  ]
+}

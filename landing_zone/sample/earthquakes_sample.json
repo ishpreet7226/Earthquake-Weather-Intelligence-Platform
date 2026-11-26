@@ -1,0 +1,184 @@
+{
+  "source": "usgs_fdsn_geojson",
+  "batch_id": "20261228T120000Z",
+  "ingestion_timestamp": "2026-12-28T12:00:00+00:00",
+  "payload": {
+    "type": "FeatureCollection",
+    "metadata": {
+      "generated": 1798459200000,
+      "title": "USGS Earthquakes Sample",
+      "status": 200,
+      "count": 6
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "id": "us7000sample1",
+        "properties": {
+          "mag": 5.4,
+          "place": "42 km ESE of Sendai, Japan",
+          "time": 1798448400000,
+          "updated": 1798452000000,
+          "tz": null,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000sample1",
+          "felt": 18,
+          "cdi": 4.2,
+          "mmi": 4.5,
+          "alert": "green",
+          "status": "reviewed",
+          "tsunami": 0,
+          "sig": 449,
+          "net": "us",
+          "code": "7000sample1",
+          "magType": "mww",
+          "type": "earthquake",
+          "title": "M 5.4 - 42 km ESE of Sendai, Japan"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [141.321, 38.124, 35.0]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "us7000sample1",
+        "properties": {
+          "mag": 5.6,
+          "place": "42 km ESE of Sendai, Japan",
+          "time": 1798448400000,
+          "updated": 1798455600000,
+          "tz": null,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000sample1",
+          "felt": 25,
+          "cdi": 4.6,
+          "mmi": 4.8,
+          "alert": "green",
+          "status": "reviewed",
+          "tsunami": 0,
+          "sig": 482,
+          "net": "us",
+          "code": "7000sample1",
+          "magType": "mww",
+          "type": "earthquake",
+          "title": "M 5.6 - 42 km ESE of Sendai, Japan"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [141.321, 38.124, 34.2]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "nc7500sample2",
+        "properties": {
+          "mag": 3.8,
+          "place": "12 km NNW of Ridgecrest, California",
+          "time": 1798441200000,
+          "updated": 1798444800000,
+          "tz": null,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc7500sample2",
+          "felt": 42,
+          "cdi": 3.5,
+          "mmi": 3.8,
+          "alert": null,
+          "status": "reviewed",
+          "tsunami": 0,
+          "sig": 225,
+          "net": "nc",
+          "code": "7500sample2",
+          "magType": "ml",
+          "type": "earthquake",
+          "title": "M 3.8 - 12 km NNW of Ridgecrest, California"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [-117.712, 35.718, 8.4]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "us7000sample3",
+        "properties": {
+          "mag": 6.1,
+          "place": "68 km W of Valparaiso, Chile",
+          "time": 1798426800000,
+          "updated": 1798434000000,
+          "tz": null,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000sample3",
+          "felt": 110,
+          "cdi": 5.8,
+          "mmi": 5.9,
+          "alert": "yellow",
+          "status": "reviewed",
+          "tsunami": 0,
+          "sig": 612,
+          "net": "us",
+          "code": "7000sample3",
+          "magType": "mww",
+          "type": "earthquake",
+          "title": "M 6.1 - 68 km W of Valparaiso, Chile"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [-72.354, -33.047, 22.7]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "ak026sample4",
+        "properties": {
+          "mag": 4.5,
+          "place": "55 km SSW of Kodiak, Alaska",
+          "time": 1798398000000,
+          "updated": 1798401600000,
+          "tz": null,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ak026sample4",
+          "felt": 3,
+          "cdi": 2.4,
+          "mmi": 3.1,
+          "alert": "green",
+          "status": "automatic",
+          "tsunami": 0,
+          "sig": 312,
+          "net": "ak",
+          "code": "026sample4",
+          "magType": "mb",
+          "type": "earthquake",
+          "title": "M 4.5 - 55 km SSW of Kodiak, Alaska"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [-152.811, 57.312, 41.0]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "us7000sample5",
+        "properties": {
+          "mag": 4.9,
+          "place": "18 km NE of Palu, Indonesia",
+          "time": 1798376400000,
+          "updated": 1798383600000,
+          "tz": null,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000sample5",
+          "felt": 14,
+          "cdi": 3.9,
+          "mmi": 4.1,
+          "alert": "green",
+          "status": "reviewed",
+          "tsunami": 0,
+          "sig": 374,
+          "net": "us",
+          "code": "7000sample5",
+          "magType": "mww",
+          "type": "earthquake",
+          "title": "M 4.9 - 18 km NE of Palu, Indonesia"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [119.985, -0.782, 12.5]
+        }
+      }
+    ]
+  }
+}
